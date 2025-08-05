@@ -1,0 +1,108 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<!-- When the page loads, calls the JavaScript function 'showSlides' and passes the argument '0' to it -->
+<body onload="showSlides(0);">
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>INTERACTIVE MEDIA AND UX</h1>
+        <!-- Javascript link with a home icon that redirects to the homepage when clicked -->
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <a onclick="window.location='index.html';"><img src = "../media/home_button.png" alt ="Home Button"></a>
+    </div>
+    <!-- Main container that holds the content on the page -->
+    <div class="main">
+        <!-- Side menu section containing navigation links -->
+        <div id="resNav" class="navbar">
+            <!-- Link to the Ubiquity page -->
+            <a href="ubiquity.html" class="menu-button">
+                <!-- Displays the text 'Attractions' inside the menu button -->
+                Ubiquity
+                <!-- Right arrow to indicate it's a clickable item -->
+                <span class="menu-arrow">></span>
+            </a>
+            <!-- Horizontal line used to visually separate the menu items -->
+            <hr>
+            <!-- Link to the Issues page -->
+            <a href="issues.html" class="menu-button">
+                Issues
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Evolution page -->
+            <a href="evolution.html" class="menu-button">
+                Evolution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Contribution page -->
+            <a href="contribution.html" class="menu-button">
+                Contribution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Approaches page -->
+            <a href="approaches.html" class="menu-button">
+                <span>Approaches</span>
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+
+            <!-- Additional information section with class for styling -->
+            <p class="info-bold">For more info visit:</p>
+            <!-- Links to external resources for more information about Tokyo -->
+            <a class="link" href="https://dreamfarmagency.com/blog/what-is-interactive-media/">Interactive Media</a>
+            <a class="link" href="https://www.ibm.com/think/topics/user-experience">User Experience</a>
+        </div>
+
+        <!-- Main content section with slideshow and description and class for styling -->
+        <div class="index-content">
+            <!-- Slideshow container fearing 3 images of interactive media -->
+            <div class="slideshow-container">
+                <!-- Images of Japan with class for styling-->
+                <div class="mySlides fade">
+                    <img src="../media/phone_buttons.png">
+                </div>
+                <div class="mySlides fade">
+                    <img src="../media/consumer behaviour.png">
+                </div>
+                <div class="mySlides fade">
+                    <img src="../media/media_connections.png">
+                </div>
+                <!-- Next and previous buttons for slideshow with class for styling -->
+                <!-- Got the html code from: https://www.w3schools.com/howto/howto_js_slideshow.asp -->
+                <a class="prev" onclick="plusSlides(1)">&#10094;</a> <!-- calls the JavaScript function 'plusSlides' with the argument '1', which moves to the next slide when clicked. -->
+                <a class="next" onclick="plusSlides(-1)">&#10095;</a> <!-- calls the JavaScript function 'plusSlides' with the argument '-1', which moves to the previous slide when clicked -->
+            </div>
+            <!-- Break between the slideshow and description -->
+            <br>
+            <!-- Description for the index page with class for styling -->
+            <p id="index-description">Step into the world of interactive media and UX design — where innovation and imagination converge to transform the way we connect, navigate, and engage with digital spaces.
+            Discover how user experience makes digital interactions more intuitive, meaningful, and enjoyable! </p>
+        </div>
+    </div>
+</body>
+
+</html>

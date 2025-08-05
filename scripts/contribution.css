@@ -1,0 +1,74 @@
+/* Container for all cards in a row layout */
+.row-cards-container {
+  display: flex; 
+  flex-direction: row; 
+  gap: 20px;
+  margin-right: 25px; 
+}
+
+/* Individual card styling */
+.contribution-card-container {
+  /* Create a "card" effect with shadows */
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); 
+  transition: 0.3s; 
+  display: flex; 
+  flex-direction: column; 
+  margin-left: 30px;
+  width: 30%; 
+  height: 650px;
+  transition: transform 0.2s ease; 
+  position: relative;
+}
+
+/* Hover effect for cards */
+.card-container:hover {
+  box-shadow: 0 8px 16px 0 #C67E58; 
+  transform: scale(1.05); 
+  cursor: pointer; 
+}
+
+/* Image section of the card */
+.card-image {
+  width: 100%; 
+  height: 30%; 
+}
+
+/* Content section of the card (headings, text, etc.) */
+.card-content-container {
+  padding: 10px 15px;
+  /* Styles for heading 2 */
+  h2 {
+      text-decoration: underline; 
+      color: #C67E58; 
+      margin-top: 12px; 
+      margin-bottom: 0; 
+  }
+  /* Styles for paragraph text */
+  p {
+      margin-top: 12px; 
+  }
+  /* Styles for heading 3 */
+  h3 {
+    margin: 0;
+    padding: 0;
+  }
+  /* Styles for any unordered lists */
+  ul {
+    margin: 10px 0px 0px 0px;
+  }
+}
+
+.card-link {
+  text-decoration: none; 
+  color: #FFFFFF; 
+  background-color: #C67E58; 
+  width: 100px; 
+  height: 30px; 
+  border-radius: 15px; 
+  padding: 5px 10px; 
+  position: absolute;
+  bottom: 60px;
+  left: 20px;
+  align-items: center;
+  padding-bottom: 0;
+}

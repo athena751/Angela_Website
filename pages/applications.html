@@ -1,0 +1,77 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<body>
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>Applications</h1>
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <!-- Javascript link with a back arrow icon that redirects to the previous page when clicked -->
+        <a onclick="window.location='contribution.html';" class="back-arrow">
+            <!-- Back arrow symbol -->
+            <span>↩</span>
+        </a>
+    </div>
+
+    <!-- Main container for the content -->
+        <div class="applications-content">
+            <!-- Container for the left section -->
+            <div class="applications-left-section">
+                <div class="applications-row-visuals">
+                    <!-- Images displaying various apps -->
+                    <img src="../media/apps.png" alt="various apps" class="applications-visuals">
+                    <!-- Images displaying a phone pop up with different functionalities -->
+                    <img src="../media/phone popup.png" alt="Media Types" class="applications-visuals">
+                </div>
+                <!-- Container for the examples -->
+                <div class="applications-examples">
+                    <!-- Subheading for the examples -->
+                    <h2>Examples:</h2>
+                    <!-- Unordered list of examples of how interactive media contributes to various applications -->
+                    <ul class="applications-examples-text">
+                        <li><em>Simulators & Calculators:</em> Demonstrate product value and assist decision-making</li>
+                        <li><em>Interactive Infographics & Maps:</em> Show information in a visual and clickable way that’s easy to explore</li>
+                        <li><em>Forms:</em> Use engaging content to collect names, emails, or other details</li>
+                        <li><em>Quizzes & Surveys:</em> Make content fun while learning about users' interests and needs.</li>
+                    </ul>
+                    <!-- Audio player with controls that plays audio file -->
+                    <audio controls src="../media/SocialMedia.mp3"></audio><p>Another important example is the use of audio elements, which can enhance user immersion, convey emotion, and make content more engaging and accessible for a wider audience.</p>
+                </div>
+            </div>
+
+            <!-- Container for the right section -->
+            <div class="applications-right-section">
+                <!-- Subheading for the overview -->
+                <h2>Overview:</h2>
+                <!-- Description of the overview-->
+                <p>Interactive media consists of digital tools—like quizzes, simulators, infographics, videos, chatbots, and games—that respond to user actions. Unlike static formats, these tools foster a two‑way interaction where users are active participants. This enhances personalized experiences and encourages engagement, particularly in marketing and training contexts.</p>
+                <p>In marketing, blending interactive digital media with traditional channels (print, TV, radio) is more cost‑efficient and impactful. It allows brands to collect real-time feedback, capture attention more effectively, and increase customer loyalty. For instance, the popularity of BuzzFeed quizzes—completed by 96% of participants—demonstrates how deeply people engage when content is interactive.</p>
+                <p>Interactive media supports critical business goals: boosting website traffic, generating and converting leads, enhancing brand loyalty, and gathering actionable first-party data. Tools like CoSchedule’s Headline Analyzer exemplify how offering interactive previews can build trust and nudge users toward paid versions</p>
+            </div>
+
+        </div>
+    </body>
+
+</html>

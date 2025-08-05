@@ -1,0 +1,75 @@
+/* Style for back arrow element */
+span {
+    font-size: 50px; 
+    color: #483D3F; 
+}
+
+/* Style for the back arrow link */
+a {
+    margin: 15px 10px 0px 0px;
+}
+
+/* Main content area: displays child sections side by side */
+.content {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+}
+
+/* Section heading styling */
+h2 {
+    margin: 0;
+    text-decoration: underline;
+    font-weight: bold;
+    color: #C67E58;
+    padding-top: 5px;
+}
+
+/* Left side of content: also half width, vertically stacked content */
+.left-section{
+    /* Flex layout for vertical stacking */
+    display: flex;
+    flex-direction: column;
+    margin: 20px 20px 0px 25px;
+    width: 50%
+}
+
+/* Align items in a row */
+.row-visuals {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+/* Style for all <h3> subheadings */
+h3 {
+    margin: 0;
+    color: #483D3F;
+}
+
+/* Container for feature lists with background and padding */
+.examples {
+    background-color: #EDC999;
+    border-radius: 15px;
+    padding: 15px 17px 0px 17px;
+    margin-top: 30px;
+}
+
+/* List styling inside feature box */
+ul.examples-text {
+    list-style-position: outside;
+    margin: 10px 0px 30px 0px;
+    padding-left: 15px;
+}
+
+/* Right side of content: holds half the width with spacing */
+.right-section{
+    margin: 10px 25px 0px 20px;
+    width: 50%;
+}
+
+/* Assigns top margin for paragraph texts */
+p {
+    margin-top: 10px;
+}
+

@@ -1,0 +1,85 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<body>
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>Education</h1>
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <!-- Javascript link with a back arrow icon that redirects to the previous page when clicked -->
+        <a onclick="window.location='contribution.html';" class="back-arrow">
+            <!-- Back arrow symbol -->
+            <span>↩</span>
+        </a>
+    </div>
+
+    <!-- Main container for the content -->
+        <div class="education-content">
+            <!-- Container for the left section -->
+            <div class="education-left-section">
+                <!-- Container for the Youtube videos -->
+                <div class="education-row-visuals">
+                    <div>
+                        <!-- Subheading describing each video -->
+                        <h3>ClassVR</h3>
+                        <!-- Embedded Youtube videos of how interactive media is used for education -->
+                        <iframe width="320" height="180" src="https://www.youtube.com/embed/A4xhzy0Nn8s?si=q6mH9VJNB1k3jQTe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <h3>PhET Simulations</h3>
+                        <iframe width="320" height="180" src="https://www.youtube.com/embed/C7DaXlHsAhw?si=OB8vPlv-m65DAfUu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <!-- Container for the examples -->
+                <div class="education-examples">
+                    <!-- Subheading for the examples -->
+                    <h2>Examples:</h2>
+                    <!-- Unordered list of examples of how interactive media contributes to education -->
+                    <ul class="education-examples-text">
+                        <li><h3>Interactive education videos:</h3> Vimeo with clickable hotspots and embedded questions</li>
+                        <li><h3>Virtual Reality (VR) and Augmented Reality (AR):</h3>  ClassVR and Eduverse</li>
+                        <li><h3>Interactive simulations:</h3> PhET for physics, chemistry, and biology</li>
+                        <li><h3>AR books:</h3> LibrARy UK, combining traditional books with app-based digital content</li>
+                        <li><h3>Smartboards and interactive whiteboards:</h3> SMART Technologies with multi-touch and collaboration tools</li>
+                        <li><h3>Virtual field trips:</h3> Nearpod VR offering 360° tours integrated into lessons</li>
+                        <li><h3>Soft skills simulations:</h3> Mursion for practicing real-life workplace interactions</li>
+                        <li><h3>Digital arts and music tools:</h3> Soundtrap for collaborative music production and digital drawing platforms</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Container for the right section -->
+            <div class="education-right-section">
+                <!-- Subheading for the overview -->
+                <h2>Overview:</h2>
+                <!-- Description of the overview -->
+                <p>Interactive media is revolutionising the educational landscape by making learning more dynamic, personalised, and engaging. Unlike traditional passive methods, interactive tools promote two-way communication, enabling students to actively participate in their learning journey. From immediate feedback to creative control, these tools empower learners and improve collaboration, motivation, and retention across age groups and subjects.</p>
+                <p>Technologies such as interactive videos, virtual reality, augmented reality, simulations, and collaborative platforms are transforming how students engage with content. These tools support differentiated learning, cater to various learning styles, and offer immersive experiences that deepen understanding and enhance real-world application. Whether it’s a virtual lab, a debate platform, or an interactive whiteboard, interactive media allows educators to create flexible, impactful, and accessible learning environments.</p>
+                <p>Interactive media also promotes equity in education by providing flexible learning beyond the traditional classroom. With device accessibility, multilingual support, and cross-platform compatibility, students can learn at their own pace and in their own environment. From early literacy tools to advanced soft skills simulations, interactive media boosts engagement, improves retention, and prepares learners for the modern world.</p>
+            </div>
+        </div>
+    </body>
+
+</html>

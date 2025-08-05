@@ -1,0 +1,73 @@
+/* Main content area: displays child sections side by side */
+.content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 15px;
+    font-family: Poppins;
+    margin-top: 0;
+}
+
+/* Section heading styling */
+h2 {
+    margin: 0;
+    text-decoration: underline;
+    font-weight: bold;
+    color: #C67E58;
+    padding-top: 5px;
+    padding-bottom: 8px;
+}
+
+.evolution-top-section {
+    margin: 0px 25px 0px 25px;
+}
+
+/* Right side of content: also half width, vertically stacked content */
+.timeline-section{
+    display: flex;
+    flex-direction: row;
+    margin: 20px 20px 0px 25px;
+    height: 30%;
+    gap: 40px;
+}
+
+/* Container for feature lists with background and padding */
+.timeline-text {
+    background-color: #EDC999;
+    border-radius: 15px;
+    padding: 15px 17px 0px 17px;
+    width: 40%;
+}
+
+/* Styling for the javascript button */
+.view-button {
+    font-family: Poppins;
+    font-size: 15px;
+    background-color: #C67E58;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    padding: 5px 6px;
+}
+
+/* Hover effect on the button */
+.view-button:hover {
+    background-color: #5A4C4E; /* slightly lighter shade */
+}
+
+/* Visual element styling inside right-section */
+.timeline-visuals{
+    width: 125%;
+    height: 100%;
+    border-radius: 5px;
+}
+
+
+
+
+

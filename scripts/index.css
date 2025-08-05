@@ -1,0 +1,78 @@
+ 
+
+/* Container for slideshow; centers and contains images */
+.slideshow-container {
+    position: absolute; 
+    margin-right: 90px; 
+    margin-left: 100px; 
+}
+  
+.mySlides {
+    /* Fixed size and stretch behavior for slideshow images */
+    img {
+      width: 900px; 
+      height: 450px; 
+      object-fit: fill; 
+    }
+}
+
+/* Code taken from w3schools and adapted and commented */
+/* https://www.w3schools.com/howto/howto_js_slideshow.asp */
+.prev,
+.next {
+    /* Styles for left/right slideshow arrows */
+    cursor: pointer; 
+    position: absolute; 
+    top: 50%; 
+    width: auto; 
+    margin-top: -22px; 
+    padding: 16px; 
+    color: white; 
+    font-weight: bold; 
+    font-size: 18px; 
+    transition: 0.6s ease; 
+    border-radius: 0 3px 3px 0; 
+    user-select: none; 
+}
+
+/* Left arrow positioning */
+.prev {
+  left: 0;
+  border-radius: 0 3px 3px 0;
+}
+
+/* Right arrow positioning */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+  
+/* On hover, add a black background color with some transparency */
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.8); 
+}
+  
+/* Fade animation class for slideshow transitions */
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s; 
+}
+
+/* Keyframes for fading effect */
+@keyframes fade {
+    from {
+      opacity: .4; /* Start with lower opacity */
+    }
+  
+    to {
+      opacity: 1; /* End with full opacity */
+    }
+}
+
+/* Large paragraph styling for introduction/summary text */
+#index-description {
+    font-size: 20px; 
+    margin: 470px 67px 0px 100px;
+    width: 900px;
+}

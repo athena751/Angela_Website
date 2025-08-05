@@ -1,0 +1,101 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<body>
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>Entertainment</h1>
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <!-- Javascript link with a back arrow icon that redirects to the previous page when clicked -->
+        <a onclick="window.location='contribution.html';" class="back-arrow">
+            <!-- Back arrow symbol -->
+            <span>↩</span>
+        </a>
+    </div>
+
+    <!-- Main container for the content -->
+        <div class="entertainment-content">
+            <!-- Container for the left section -->
+            <div class="entertainment-left-section">
+                <!-- Container for the images -->
+                <div class="entertainment-row-visuals">
+                    <!-- Video with controls that play, pause, stop and mute when pressed-->
+                    <video controls="controls" class="entertainment-video">
+                        <!-- Original video source -->
+                        <source src="../media/Interactive Media.mp4" type="video/mp4" />
+                    </video>
+                    <!-- Paragraph text describing the video on the left -->
+                    <p>The example on the left demonstrates how interactive media can be used in entertainment contexts.</p>
+                </div>
+                <!-- Container for the examples -->
+                <div class="entertainment-examples">
+                    <!-- Subheading for the examples -->
+                    <h2>Examples:</h2>
+                    <!-- Unordered list of examples of how interactive media contributes to entertainment -->
+                    <ul class="entertainment-examples-text">
+                        <!-- Unordered list within list of examples for each entertainment -->
+                        <li><h3>Movies:</h3>
+                            <ul>
+                                <li><em>Avatar</em> - CGI, 3D effects, motion capture</li>
+                                <li><em>Avengers</em> - advanced visual effects and animation</li>
+                                <li><em>The Matrix</em> - bullet-time visual effect and green screen compositing</li>
+                            </ul>
+                        </li>
+
+                        <li><h3>Video Games:</h3>
+                            <ul>
+                                <li><em>Minecraft</em> - sandbox creativity, pixel-style graphics, sound design</li>
+                                <li><em>The Legend of Zelda: Breath of the Wild</em> - open-world exploration, dynamic visuals, immersive soundscape</li>
+                                <li><em>Stardew Valley</em> - pixel art, background music, interactive storytelling</li>
+                            </ul>
+                        </li>
+
+                        <li><h3>Music Videos:</h3>
+                            <ul>
+                                <li><em>Michael Jackson's Thriller</em> - dance, costumes, special effects</li>
+                                <li><em>Beyoncé and Travis Scott</em> - cutting-edge visuals and animation</li>
+                                <li><em>Coldplay’s Up&Up</em> - heavy use of visual metaphors and CGI</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Container for the right section -->
+            <div class="entertainment-right-section">
+                <!-- Subheading for the overview -->
+                <h2>Overview:</h2>
+                <!-- Description of the overview-->
+                <p>Multimedia has significantly transformed the entertainment industry, making it more interactive, immersive, and engaging than ever before. Whether it’s through films, video games, or music videos, multimedia technologies have changed how audiences consume and participate in entertainment.</p>
+                <p>In movies, the use of special effects, CGI, animation, and 3D graphics has allowed filmmakers to create visually stunning worlds that draw audiences deeper into the story. These technologies turn viewers into active participants in the cinematic experience, as seen in major blockbusters that rely heavily on multimedia innovations.</p>
+                <p>Video games and music videos have also embraced multimedia to enhance storytelling and user interaction. In gaming, realistic sound, dynamic visuals, and multiplayer capabilities create lifelike experiences, while music videos use visual effects and storytelling to deepen the emotional impact of the music.</p>
+                <!-- Image of social issues with alt text -->
+                <img class="entertainment-image" src="../media/Sandbox Gaming.png" alt="Entertainment Examples">
+            </div>
+
+        </div>
+    </body>
+
+</html>

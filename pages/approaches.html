@@ -1,0 +1,148 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Link to external CSS file for styling the specific page -->
+    <link rel="stylesheet" href="../scripts/approaches.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<body>
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>Approaches</h1>
+        <!-- Javascript link with a home icon that redirects to the homepage when clicked -->
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <a onclick="window.location='index.html';"><img src = "../media/home_button.png" alt ="Home Button"></a>
+    </div>
+
+    <!-- Main container that holds the content on the page -->
+    <div class="main">
+        <!-- Side menu section containing navigation links -->
+        <div id="resNav" class="navbar">
+            <!-- Link to the Ubiquity page -->
+            <a href="ubiquity.html" class="menu-button">
+                <!-- Displays the text 'Attractions' inside the menu button -->
+                Ubiquity
+                <!-- Right arrow to indicate it's a clickable item -->
+                <span class="menu-arrow">></span>
+            </a>
+            <!-- Horizontal line used to visually separate the menu items -->
+            <hr>
+            <!-- Link to the Issues page -->
+            <a href="issues.html" class="menu-button">
+                Issues
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Evolution page -->
+            <a href="evolution.html" class="menu-button">
+                Evolution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Contribution page -->
+            <a href="contribution.html" class="menu-button">
+                Contribution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Approaches page -->
+            <a href="approaches.html" class="menu-button">
+                Approaches
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+
+            <!-- Additional information section with class for styling -->
+            <p class="info-bold">For more info visit:</p>
+            <!-- Links to external resources for more information about Tokyo -->
+            <a class="link" href="https://dreamfarmagency.com/blog/what-is-interactive-media/">Interactive Media</a>
+            <a class="link" href="https://www.ibm.com/think/topics/user-experience">User Experience</a>
+        </div>
+
+        <!-- Main container for the content -->
+        <div class="content">
+            <div class="menu-bar">
+                <a href="#agile" class="approaches-menu">Agile</a>
+                <a href="#waterfall" class="approaches-menu">Waterfall</a>
+                <a href="#end-users" class="approaches-menu">End-users</a>
+                <a href="#prototyping" class="approaches-menu">Prototyping</a>
+                <a href="#outsourcing" class="approaches-menu">Outsourcing</a>
+            </div>
+            
+            <!-- Container for the column of cards -->
+            <div class="column-cards-container">
+                <!-- Container for the entire card -->
+                <div class="card-container">
+                    <!-- Container for the text content within the card -->
+                    <div class="card-content-container">
+                        <!-- Title for the card -->
+                        <h2 id="agile">Agile:</h2>
+                        <!-- Short description of the approach -->
+                        <p>Focused on an effective project development team, without formal, documented requirements. Development is characteristically fast paced but can also change to meet demands in real time, without the inertial present with more traditional approaches. Once part of the project complete, it is individually tested, evaluated and implemented independent of other parts of the developing information system, creating an updated version of the system.</p>
+                        <p>In order for this approach to be successful, team management, organisation and communication are paramount. This can be through frequent meetings, face to face or through video conferencing software.</p>
+                    </div>
+                    <!-- Image illustrating the approach -->
+                    <img class="card-image" src="../media/agile.png" alt="Agile Approach">
+                </div>
+
+                <div class="card-container">
+                    <div class="card-content-container">
+                        <h2 id="waterfall">Waterfall:</h2>
+                        <p>The traditional approach to creating a new system consisting of fixed stages, which are completed in a specific order flowing from one stage to the next. Each stage is completed in full before moving to the next. To go back and redo a stage would be too expensive and take too much time.</p>
+                        <P>The Waterfall methodology offers a clear, structured approach with defined stages, fixed costs, and well-documented planning, making it ideal for projects with set outcomes. Its upfront planning reduces risks, simplifies tracking, and enhances accountability within teams. Additionally, it minimises delays from changing requirements and supports repeatable processes, even with less-experienced team members.</P>
+                    </div>
+                    <img class="card-image" src="../media/waterfall.png" alt="Waterfall Approach">
+                </div>
+                
+                <div class="card-container">
+                    <div class="card-content-container">
+                        <h2 id="end-users">End-users:</h2>
+                        <p>The end-users create a project team to develop a new system. The team may also include other members who specialise in project management or contain skills relevant to the system being developed, but end-users are involved at every stage of development. This type of development could be employed in most other types of approach.</p>
+                        <p>End users vary widely in technical skill, needs, and objectives, requiring developers to design accessible, user-friendly systems that cater to diverse use cases. Additionally, incorporating user feedback allows for continuous improvement and ensures the technology remains relevant and effective.</p>
+                    </div>
+                    <img class="card-image" src="../media/end-users.png" alt="End-users Approach">
+                </div>
+
+                <div class="card-container">
+                    <div class="card-content-container">
+                        <h2 id="prototyping">Prototyping:</h2>
+                        <p>Involves creating a working model of a system. This model may be created to emulate an existing system or a new concept. This allows experimentation with different ideas that the developers may have. A prototype may be built so a developer can gain a better understanding of the necessary components of a system, or to clarify the project team’s understanding of a problem.</p>
+                        <p>Throughout the prototyping development approach, potential users and participants may be consulted to obtain feedback. When feedback is obtained, developers can then modify the prototype to satisfy the specific needs of the participants. This feedback / modification cycle can occur multiple times until the solution is finalised. Technology that may be used to create a requirements prototype includes application packages tools such as screen generators and report generators.</p>
+                    </div>
+                    <img class="card-image" src="../media/prototyping.png" alt="Prototyping Approach">
+                </div>
+
+                <div class="card-container">
+                    <div class="card-content-container">
+                        <h2 id="outsourcing">Outsourcing:</h2>
+                        <p>May be used when a development team determines they do not have the skills or resources to complete part of a project. The project manager will then contract an external team specialising in the aspect required by the project. A project manager may contact a web design company to develop a website portion of an information system they are developing. In this case outsourcing may save time and financial costs, as the project team is freed up to work on other parts of the project.</p>
+                        <p>For example, companies may outsource manufacturing components, cloud storage, bookkeeping, or HR functions like payroll. When used effectively, outsourcing can improve efficiency and offer a competitive advantage.</p>
+                    </div>
+                    <img class="card-image" src="../media/outsourcing.png" alt="Outsourcing Approach">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

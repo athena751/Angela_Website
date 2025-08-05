@@ -1,0 +1,115 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<body>
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>Ubiquity</h1>
+        <!-- Javascript link with a home icon that redirects to the homepage when clicked -->
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <a onclick="window.location='index.html';"><img src = "../media/home_button.png" alt ="Home Button"></a>
+    </div>
+
+    <!-- Main container that holds the content on the page -->
+    <div class="main">
+        <!-- Side menu section containing navigation links -->
+        <div id="resNav" class="navbar">
+            <!-- Link to the Ubiquity page -->
+            <a href="ubiquity.html" class="menu-button">
+                <!-- Displays the text 'Attractions' inside the menu button -->
+                Ubiquity
+                <!-- Right arrow to indicate it's a clickable item -->
+                <span class="menu-arrow">></span>
+            </a>
+            <!-- Horizontal line used to visually separate the menu items -->
+            <hr>
+            <!-- Link to the Issues page -->
+            <a href="issues.html" class="menu-button">
+                Issues
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Evolution page -->
+            <a href="evolution.html" class="menu-button">
+                Evolution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Contribution page -->
+            <a href="contribution.html" class="menu-button">
+                Contribution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Approaches page -->
+            <a href="approaches.html" class="menu-button">
+                Approaches
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+
+            <!-- Additional information section with class for styling -->
+            <p class="info-bold">For more info visit:</p>
+            <!-- Links to external resources for more information about Tokyo -->
+            <a class="link" href="https://dreamfarmagency.com/blog/what-is-interactive-media/">Interactive Media</a>
+            <a class="link" href="https://www.ibm.com/think/topics/user-experience">User Experience</a>
+        </div>
+
+        <!-- Main container for the content -->
+        <div class="ubiquity-content">
+            <!-- Container for the right section -->
+            <div class="ubiquity-left-section">
+                <!-- Subheading for the overview -->
+                <h2>Overview:</h2>
+                <!-- Description of the overview-->
+                <p>Interactive media is ubiquitous and an increasingly essential part of many different enterprises. Interactive media has become a prerequisite for successful businesses to create an online presence using the internet, dedicated apps and social media tools.</p>
+                <p>Interactive Media & User Experience Interactive media refers to software and web-based applications that allow users to control their navigation and engage with content. Media includes data types such as text, image, audio, video, animation, and hypermedia which when combined create interactive multimedia products. Media can be made interactive using hyperlinks and anchors that allow for information and files to be connected at the click of a button. A user interacts with specific media objects to control their engagement with an interactive media system.</p>
+                <p>Applications aim to evoke specific feelings as the user interacts with the media system. This concept is known as user experience, or ‘UX’. Based on an interactive system’s purpose, applications provide targeted user experiences such as intuitiveness, entertainment, satisfaction, social connectivity, professionalism, escapism, or an environment isolated focus.</p>
+            </div>
+
+            <!-- Container for the left section -->
+            <div class="ubiquity-right-section">
+                <div>
+                    <!-- Images displaying various media types -->
+                    <img src="../media/mediaTypes.png" alt="Media Types" class="ubiquity-visuals">
+                </div>
+                <!-- Container for the location content -->
+                <div class="ubiquity-features">
+                    <!-- Subheading for the visitor tips of the location-->
+                    <h2>Features related to user experience:</h2>
+                    <!-- Unordered list for displaying visitor tips with a container for the tips text -->
+                    <ul class="ubiquity-features-text">
+                        <li><h3>Interactivity:</h3> Users engage with the system to control navigation and overall experience.</li>
+                        <li><h3>User Interface (UI):</h3> Information and tools displayed for users to interact with.</li>
+                        <li><h3>Accessibility:</h3> Features that support the user interacting with information, such as language and disability support.</li>
+                        <li><h3>Technical Performance:</h3> The degree to which a program is efficient in use of processing power and storage resources.</li>
+                        <li><h3>Data Quality:</h3> Information being accurate, up to date and relevant to the user’s needs within the system’s purpose.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </body>
+
+</html>

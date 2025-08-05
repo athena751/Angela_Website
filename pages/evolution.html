@@ -1,0 +1,115 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<body>
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>Evolution</h1>
+        <!-- Javascript link with a home icon that redirects to the homepage when clicked -->
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <a onclick="window.location='index.html';"><img src = "../media/home_button.png" alt ="Home Button"></a>
+    </div>
+
+    <!-- Main container that holds the content on the page -->
+    <div class="main">
+        <!-- Side menu section containing navigation links -->
+        <div id="resNav" class="navbar">
+            <!-- Link to the Ubiquity page -->
+            <a href="ubiquity.html" class="menu-button">
+                <!-- Displays the text 'Attractions' inside the menu button -->
+                Ubiquity
+                <!-- Right arrow to indicate it's a clickable item -->
+                <span class="menu-arrow">></span>
+            </a>
+            <!-- Horizontal line used to visually separate the menu items -->
+            <hr>
+            <!-- Link to the Issues page -->
+            <a href="issues.html" class="menu-button">
+                Issues
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Evolution page -->
+            <a href="evolution.html" class="menu-button">
+                Evolution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Contribution page -->
+            <a href="contribution.html" class="menu-button">
+                Contribution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Approaches page -->
+            <a href="approaches.html" class="menu-button">
+                Approaches
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+
+            <!-- Additional information section with class for styling -->
+            <p class="info-bold">For more info visit:</p>
+            <!-- Links to external resources for more information about Tokyo -->
+            <a class="link" href="https://dreamfarmagency.com/blog/what-is-interactive-media/">Interactive Media</a>
+            <a class="link" href="https://www.ibm.com/think/topics/user-experience">User Experience</a>
+        </div>
+
+        <!-- Main container for the content -->
+        <div class="evolution-content">
+            <div class="evolution-top-section">
+                <!-- Subheading for the overview -->
+                <h2>Overview:</h2>
+                <!-- Description of the overview-->
+                <p>The evolution of interactive media encompasses the technological advancements that have laid the foundation for current systems. One example is blogs, which allow users to post specific media types and enable others to comment on those posts. This creates a sense of community as users can engage with each other's contributions. Initially dedicated sites have evolved into integrated features on social media platforms, enhancing user interaction.</p>
+                <p>Streaming services represent another significant advancement in the distribution of online video. Previously, downloading large video files was time-consuming. However, modern compression techniques, such as MP4, allow for efficient buffering of data, significantly improving user experience. Users can now access high-resolution content quickly and without delay.</p>
+                <p>Digital radio has similarly transformed from traditional single-channel broadcasts to multiple channels in a digital format, allowing listeners to enjoy content on various devices, including computers, tablets, and smartphones.</p>
+            </div>
+        
+            <!-- Container for the left section -->
+            <div class="timeline-section">
+                <!-- Container for the location content -->
+                <div class="timeline-text">
+                    <!-- Subheading for the visitor tips of the location-->
+                    <h2>Timeline:</h2>
+                    <!-- Description of the timeline -->
+                    <p>This timeline shows the evolution of interactive web-based media, from early blogging and information-sharing platforms to the rise of social media, video streaming, and digital audio services.</p>
+
+                    <!-- JavaScript button that enlarges the image to full size on a new tab -->
+                    <button onclick="openTimelineImage()" class="view-button">
+                        View Enlarged Timeline
+                    </button>
+                </div>
+
+                <!-- Timeline Image -->
+                <div>
+                    <img src="../media/Interactive Media Timeline.png" alt="Interactive Media Timeline" class="timeline-visuals">
+                </div>
+            </div>
+        </div>
+    </body>
+
+</html>

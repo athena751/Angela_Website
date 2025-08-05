@@ -1,0 +1,150 @@
+<!-- Defines the document type as HTML5 -->
+<!DOCTYPE html>
+<!-- Opens the HTML document -->
+<html>
+
+<!-- Contains links to resources such as CSS files, Javascripts, and the page title -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Link to Google Fonts for Poppins font style -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <!-- Link to a common CSS file for shared elements -->
+    <link rel="stylesheet" href="../scripts/main.css">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Link to external JavaScript file for slideshow functionality -->
+    <script src="../scripts/scripts.js"></script>
+    <!-- Title of the webpage that appears on the browser tab -->
+    <title>Interactive Media</title>
+</head>
+
+<!--Start tag for the body of the HTML document, which defines the main content that will be displayed on the webpage-->
+<body>
+    <!-- Container for the logo with class for styling -->
+    <div class="header">
+        <!--shows the icon and when the icon is clicked runs the navFunction JavaScript code-->
+        <a href="javascript:void(0);" class="icon" onclick="navFunction()">
+        <!--downloads the far far-bars from the web--><i class="fa fa-bars"></i> </a> 
+        <!-- Heading of the website -->
+        <h1>Issues</h1>
+        <!-- Javascript link with a home icon that redirects to the homepage when clicked -->
+        <!-- Got the javascript code from: https://www.w3schools.com/jsref/event_onclick.asp -->
+        <a onclick="window.location='index.html';"><img src = "../media/home_button.png" alt ="Home Button"></a>
+    </div>
+
+    <!-- Main container that holds the content on the page -->
+    <div class="main">
+        <!-- Side menu section containing navigation links -->
+        <div id="resNav" class="navbar">
+            <!-- Link to the Ubiquity page -->
+            <a href="ubiquity.html" class="menu-button">
+                <!-- Displays the title of each page inside the menu button -->
+                Ubiquity
+                <!-- Right arrow to indicate it's a clickable item -->
+                <span class="menu-arrow">></span>
+            </a>
+            <!-- Horizontal line used to visually separate the menu items -->
+            <hr>
+            <!-- Link to the Issues page -->
+            <a href="issues.html" class="menu-button">
+                Issues
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Evolution page -->
+            <a href="evolution.html" class="menu-button">
+                Evolution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Contribution page -->
+            <a href="contribution.html" class="menu-button">
+                Contribution
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+            <!-- Link to the Approaches page -->
+            <a href="approaches.html" class="menu-button">
+                Approaches
+                <span class="menu-arrow">></span>
+            </a>
+            <hr>
+
+            <!-- Additional information section with class for styling -->
+            <p class="info-bold">For more info visit:</p>
+            <!-- Links to external resources for more information about Tokyo -->
+            <a class="link" href="https://dreamfarmagency.com/blog/what-is-interactive-media/">Interactive Media</a>
+            <a class="link" href="https://www.ibm.com/think/topics/user-experience">User Experience</a>
+        </div>
+
+        <!-- Main container for the content -->
+        <div class="issues-content">
+            <!-- Container for the row of attraction cards -->
+            <div class="row-cards-container">
+                <!-- First issues card -->
+                <div class="issues-card-container">
+                    <!-- Image of legal issues with alt text -->
+                    <img class="card-image" src="../media/legal issues.png" alt="Legal Issues">
+                    <!-- Container for the text content within the card -->
+                    <div class="card-content-container">
+                        <!-- Title for the card -->
+                        <h2>Legal:</h2>
+                        <!-- Short description of Disneyland -->
+                        <p>These pertain to laws and regulations that are mandatory and enforceable, which must be adhered to by the systems we develop.</p>
+                        <!-- Unordered list of examples of the issue -->
+                        <h3><em>Examples:</em></h3>
+                        <ul>
+                            <li>Copyright</li>
+                            <li>Privacy</li>
+                            <li>Health and Safety</li>
+                        </ul>
+                    </div>
+                </div>
+                    
+                <!-- Second issues card -->
+                <div class="issues-card-container">
+                    <!-- Image of social issues with alt text -->
+                    <img class="card-image" src="../media/social issues.png" alt="Social Issues">
+                    <!-- Container for the text content within the card -->
+                    <div class="card-content-container">
+                        <!-- Title for the card -->
+                        <h2>Social:</h2>
+                        <!-- Short description of the issue -->
+                        <p>These involve the interactivity options between users, which can have both positive and negative implications. It is important to consider how virtual communities are formed and how user experiences are shaped within these communities.</p>
+                        <!-- Unordered list of examples of the issue -->
+                        <h3><em>Examples:</em></h3>
+                        <ul>
+                            <li>Changing nature of work</li>
+                            <li>Globalisation</li>
+                            <li>Interpersonal Relationships</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Third issues card -->
+                <div class="issues-card-container">
+                    <!-- Image of ethical issues with alt text -->
+                    <img class="card-image" src="../media/ethical issues.png" alt="Ethical Issues">
+                    <!-- Container for the text content within the card -->
+                    <div class="card-content-container">
+                        <!-- Title for the card -->
+                        <h2>Ethical:</h2>
+                        <!-- Short description of ethical issues -->
+                        <p> These reflect the morals and values of the community for which we are developing the system. It is vital to align our systems with users' perceptions of right and wrong to encourage their engagement.</p>
+                        <!-- Unordered list of examples of the issue -->
+                        <h3><em>Examples:</em></h3>
+                        <ul>
+                            <li>Data Integrity</li>
+                            <li>Inclusitivity, Accessibility, Cultural</li>
+                            <li>Privacy</li>
+                            <li>Appropriate Use of Info</li>
+                            <li>Access to Info</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
